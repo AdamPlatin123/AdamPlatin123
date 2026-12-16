@@ -18,12 +18,12 @@ Independently built **verification pipeline for the DeepSeek Harness plugin ecos
 → [Engine source engine/](https://github.com/AdamPlatin123/dsh-plugin-radar/tree/main/engine) · [Architecture doc](https://github.com/AdamPlatin123/dsh-plugin-radar/blob/main/docs/radar/architecture.md) · [Data contracts](https://github.com/AdamPlatin123/dsh-plugin-radar/blob/main/docs/radar/data-contracts.md) · [Data API docs/api.md](https://github.com/AdamPlatin123/dsh-plugin-radar/blob/main/docs/api.md)
 (Discovery/aggregation/rendering/distribution engines are open-sourced; the test engine is on the open-sourcing roadmap — the repo ships CI smoke tests as runnable self-evidence.)
 
-### [dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) · ★9,056 · Admin / Core Maintainer · Python/React
+### [dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) · ★9,089 · Admin / Core Maintainer · Python/React
 
 **39 merged PRs** spanning terminal security, portable-package update integrity, install recovery, and rendering regressions. Day-to-day responsibilities include code review, issue triage, and compatibility maintenance. Representative fixes are listed under *Representative Upstream Contributions* below. Reached GitHub Trending (React) daily #7.
 
 
-### [Open-Deep-Research-workflow-on-Dify](https://github.com/AdamPlatin123/Open-Deep-Research-workflow-on-Dify) · ★322 · Owner · YAML
+### [Open-Deep-Research-workflow-on-Dify](https://github.com/AdamPlatin123/Open-Deep-Research-workflow-on-Dify) · ★321 · Owner · YAML
 
 Deep-research workflow on Dify: multi-source retrieval → outline → cited research report. Included with attribution in [Awesome-Dify-Workflow (10.8k★)](https://github.com/svcvit/Awesome-Dify-Workflow): [inclusion commit](https://github.com/svcvit/Awesome-Dify-Workflow/commit/565ad61a6dcb564a158ddb420a47e058af9468a0).
 
@@ -95,9 +95,9 @@ Full list in [AWARDS.md](AWARDS.md).
 **Timeline**
 
 - 2023-12 Joined GitHub · 2024 Dify / FastGPT ecosystem workflows
-- 2025-02 Open-Deep-Research-workflow-on-Dify (322★)
+- 2025-02 Open-Deep-Research-workflow-on-Dify (321★)
 - 2026 BioHermes · gomoku_rl_demo · Legacycode-win3.2
-- 2026-08 dsh-plugin-radar (1,507★) · dsh-TUI (9,056★, 39 merged PRs, Admin) · dsh-zcf (11,908+ downloads) · dsh-tonghuashun
+- 2026-08 dsh-plugin-radar (1,507★) · dsh-TUI (9,089★, 39 merged PRs, Admin) · dsh-zcf (11,908+ downloads) · dsh-tonghuashun
 
 </details>
 
